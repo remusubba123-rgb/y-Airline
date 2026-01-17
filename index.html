@@ -1,0 +1,188 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Yangdon Airline | Book Flights</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <style>
+        body {
+            margin: 0;
+            font-family: Arial, Helvetica, sans-serif;
+            background: #f4f6f8;
+        }
+
+        header {
+            background: #003366;
+            color: white;
+            padding: 15px 40px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        header h1 {
+            margin: 0;
+            font-size: 24px;
+        }
+
+        nav a {
+            color: white;
+            margin-left: 20px;
+            text-decoration: none;
+            font-weight: bold;
+        }
+
+        .hero {
+            background: linear-gradient(to right, #003366, #00509e);
+            color: white;
+            padding: 50px 20px;
+            text-align: center;
+        }
+
+        .hero h2 {
+            margin-bottom: 10px;
+        }
+
+        .booking-box {
+            background: white;
+            max-width: 900px;
+            margin: -40px auto 40px;
+            padding: 25px;
+            border-radius: 10px;
+            box-shadow: 0 10px 30px rgba(0,0,0,0.15);
+        }
+
+        .trip-type {
+            margin-bottom: 20px;
+        }
+
+        .trip-type label {
+            margin-right: 20px;
+            font-weight: bold;
+        }
+
+        .form-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+            gap: 15px;
+        }
+
+        .form-group label {
+            display: block;
+            font-weight: bold;
+            margin-bottom: 5px;
+        }
+
+        .form-group input,
+        .form-group select {
+            width: 100%;
+            padding: 10px;
+            border-radius: 6px;
+            border: 1px solid #ccc;
+        }
+
+        .search-btn {
+            margin-top: 25px;
+            text-align: center;
+        }
+
+        .search-btn button {
+            background: #ff6600;
+            color: white;
+            border: none;
+            padding: 14px 40px;
+            font-size: 16px;
+            border-radius: 30px;
+            cursor: pointer;
+            font-weight: bold;
+        }
+
+        .search-btn button:hover {
+            background: #e65c00;
+        }
+
+        footer {
+            background: #003366;
+            color: white;
+            text-align: center;
+            padding: 15px;
+        }
+    </style>
+</head>
+
+<body>
+
+<header>
+    <h1>Yangdon Airline</h1>
+    <nav>
+        <a href="#">Book</a>
+        <a href="#">Manage Booking</a>
+        <a href="#">Check-in</a>
+        <a href="#">Support</a>
+    </nav>
+</header>
+
+<section class="hero">
+    <h2>Fly Smart. Fly Yangdon.</h2>
+    <p>Book affordable and reliable flights across Bhutan & beyond</p>
+</section>
+
+<section class="booking-box">
+    <div class="trip-type">
+        <label><input type="radio" name="trip" checked> One Way</label>
+        <label><input type="radio" name="trip"> Round Trip</label>
+    </div>
+
+    <div class="form-grid">
+        <div class="form-group">
+            <label>From</label>
+            <input type="text" placeholder="City or Airport">
+        </div>
+
+        <div class="form-group">
+            <label>To</label>
+            <input type="text" placeholder="City or Airport">
+        </div>
+
+        <div class="form-group">
+            <label>Departure</label>
+            <input type="date">
+        </div>
+
+        <div class="form-group">
+            <label>Return</label>
+            <input type="date">
+        </div>
+
+        <div class="form-group">
+            <label>Passengers</label>
+            <select>
+                <option>1 Adult</option>
+                <option>2 Adults</option>
+                <option>3 Adults</option>
+                <option>4 Adults</option>
+            </select>
+        </div>
+
+        <div class="form-group">
+            <label>Class</label>
+            <select>
+                <option>Economy</option>
+                <option>Premium Economy</option>
+                <option>Business</option>
+            </select>
+        </div>
+    </div>
+
+    <div class="search-btn">
+        <button>Search Flights</button>
+    </div>
+</section>
+
+<footer>
+    © 2026 Yangdon Airline | Safe • Reliable • Bhutanese
+</footer>
+
+</body>
+</html>
